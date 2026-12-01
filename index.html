@@ -15,7 +15,7 @@
       rel="stylesheet"
       href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     />
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/styles.css?v=fb6783bd6fef" />
   </head>
 
   <body>
@@ -47,122 +47,122 @@
 
     <main class="container">
       <div id="dashboard-pin" class="dashboard-pin">
-        <div id="filters-sticky" class="filters-sticky">
-          <div class="filters-heading">
-            <div class="filter-title">Filtrar por</div>
-            <label class="pin-mode-label" for="pin-mode"
-              >Fijar en pantalla:
-              <select id="pin-mode" aria-label="Modo de fijación">
-                <option value="ninguno">Sin fijar</option>
-                <option value="filtros">Sólo filtros</option>
-                <option value="ambos">Filtros + KPIs</option>
-              </select>
-            </label>
-          </div>
-
-          <section class="filters-bar">
-            <input
-              id="f-search"
-              class="filter-input"
-              type="text"
-              placeholder="Buscar CLUES o unidad"
-            />
-
-            <select id="f-categoria">
-              <option value="">Todas las categorías</option>
+      <div id="filters-sticky" class="filters-sticky">
+        <div class="filters-heading">
+          <div class="filter-title">Filtrar por</div>
+          <label class="pin-mode-label" for="pin-mode">Fijar en pantalla:
+            <select id="pin-mode" aria-label="Modo de fijación">
+              <option value="ninguno">Sin fijar</option>
+              <option value="filtros">Sólo filtros</option>
+              <option value="ambos">Filtros + KPIs</option>
             </select>
-
-            <select id="f-etapa">
-              <option value="">Todas las etapas</option>
-            </select>
-
-            <span class="results-count" id="results-count">0 unidades</span>
-
-            <select id="f-entidad">
-              <option value="">Todas las entidades</option>
-            </select>
-
-            <select id="f-tipologia">
-              <option value="">Todas las tipologías</option>
-            </select>
-
-            <div class="range-filter">
-              <label>Avance mínimo <strong id="avance-value">0%</strong></label>
-              <input
-                id="f-avance"
-                type="range"
-                min="0"
-                max="100"
-                value="0"
-                step="1"
-              />
-            </div>
-
-            <button class="filter-reset" id="btn-reset">↺ Restablecer</button>
-          </section>
+          </label>
         </div>
 
-        <section class="kpi-grid">
-          <article
-            class="kpi-card kpi-clickable"
-            style="--kpi-color: var(--verde)"
-            onclick="filtrarKpi('total')"
-          >
-            <div class="kpi-label">Total en seguimiento</div>
-            <div class="kpi-value" id="kpi-total">0</div>
-            <div class="kpi-sub">Unidades hospitalarias</div>
-          </article>
+        <section class="filters-bar">
+          <input
+            id="f-search"
+            class="filter-input"
+            type="text"
+            placeholder="Buscar CLUES o unidad"
+          />
 
-          <article
-            class="kpi-card kpi-clickable"
-            style="--kpi-color: #722222"
-            onclick="filtrarKpi('sin')"
-          >
-            <div class="kpi-label">Sin inicio</div>
-            <div class="kpi-value" id="kpi-sin">0</div>
-            <div class="kpi-sub">0% de avance</div>
-          </article>
+          <select id="f-categoria">
+            <option value="">Todas las categorías</option>
+          </select>
 
-          <article
-            class="kpi-card kpi-clickable"
-            style="--kpi-color: #4aa090"
-            onclick="filtrarKpi('proceso')"
-          >
-            <div class="kpi-label">En proceso</div>
-            <div class="kpi-value" id="kpi-proceso">0</div>
-            <div class="kpi-sub">&gt; 0% a 74.9%</div>
-          </article>
+          <select id="f-etapa">
+            <option value="">Todas las etapas</option>
+          </select>
 
-          <article
-            class="kpi-card kpi-clickable"
-            style="--kpi-color: #3070c0"
-            onclick="filtrarKpi('alto')"
-          >
-            <div class="kpi-label">Uso parcial</div>
-            <div class="kpi-value" id="kpi-alto">0</div>
-            <!-- <div class="kpi-sub">75% a 99.9%</div> -->
-            <div class="kpi-sub">Sólo PHEDS o sólo MoCE</div>
-          </article>
+          <span class="results-count" id="results-count">0 unidades</span>
 
-          <article
-            class="kpi-card kpi-clickable"
-            style="--kpi-color: var(--sabila)"
-            onclick="filtrarKpi('completo')"
-          >
-            <div class="kpi-label">Uso completo</div>
-            <div class="kpi-value" id="kpi-completo">0</div>
-            <!-- <div class="kpi-sub">100% de avance</div> -->
-            <div class="kpi-sub">PHEDS y MoCE</div>
-          </article>
+          <select id="f-entidad">
+            <option value="">Todas las entidades</option>
+          </select>
 
-          <article class="kpi-card" style="--kpi-color: var(--beige-osc)">
-            <div class="kpi-label">Avance promedio</div>
-            <div class="kpi-value">
-              <span id="kpi-prom">0.0</span><span>%</span>
-            </div>
-            <div class="kpi-sub">Resultado filtrado</div>
-          </article>
+          <select id="f-tipologia">
+            <option value="">Todas las tipologías</option>
+          </select>
+
+          <div class="range-filter">
+            <label>Avance mínimo <strong id="avance-value">0%</strong></label>
+            <input
+              id="f-avance"
+              type="range"
+              min="0"
+              max="100"
+              value="0"
+              step="1"
+            />
+          </div>
+
+          <button class="filter-reset" id="btn-reset">↺ Restablecer</button>
         </section>
+      </div>
+
+      <section class="kpi-grid">
+        <article
+          class="kpi-card kpi-clickable"
+          style="--kpi-color: var(--verde)"
+          onclick="filtrarKpi('total')"
+        >
+          <div class="kpi-label">Total en seguimiento</div>
+          <div class="kpi-value" id="kpi-total">0</div>
+          <div class="kpi-sub">Unidades hospitalarias</div>
+        </article>
+
+        <article
+          class="kpi-card kpi-clickable"
+          style="--kpi-color: #722222"
+          onclick="filtrarKpi('sin')"
+        >
+          <div class="kpi-label">Sin inicio</div>
+          <div class="kpi-value" id="kpi-sin">0</div>
+          <div class="kpi-sub">0% de avance</div>
+        </article>
+
+        <article
+          class="kpi-card kpi-clickable"
+          style="--kpi-color: #4aa090"
+          onclick="filtrarKpi('proceso')"
+        >
+          <div class="kpi-label">En proceso</div>
+          <div class="kpi-value" id="kpi-proceso">0</div>
+          <div class="kpi-sub">&gt; 0% a 74.9%</div>
+        </article>
+
+        <article
+          class="kpi-card kpi-clickable"
+          style="--kpi-color: #3070c0"
+          onclick="filtrarKpi('alto')"
+        >
+          <div class="kpi-label">Uso parcial</div>
+          <div class="kpi-value" id="kpi-alto">0</div>
+          <!-- <div class="kpi-sub">75% a 99.9%</div> -->
+          <div class="kpi-sub">Sólo PHEDS o sólo MoCE</div>
+        </article>
+
+        <article
+          class="kpi-card kpi-clickable"
+          style="--kpi-color: var(--sabila)"
+          onclick="filtrarKpi('completo')"
+        >
+          <div class="kpi-label">Uso completo</div>
+          <div class="kpi-value" id="kpi-completo">0</div>
+          <!-- <div class="kpi-sub">100% de avance</div> -->
+          <div class="kpi-sub">PHEDS y MoCE</div>
+        </article>
+
+        <article class="kpi-card" style="--kpi-color: var(--beige-osc)">
+          <div class="kpi-label">Avance promedio</div>
+          <div class="kpi-value">
+            <span id="kpi-prom">0.0</span><span>%</span>
+          </div>
+          <div class="kpi-sub">Resultado filtrado</div>
+        </article>
+      </section>
+
       </div>
 
       <section class="bottom-grid">
@@ -291,7 +291,7 @@
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=83f19e5c51a6"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   </body>
 </html>

@@ -4,11 +4,11 @@ import unicodedata
 import re
 import math
 from pathlib import Path
-import geopandas as gpd
+import argparse
 
-archivo_excel = Path("excel/unidades.xlsx")
-salida_json = Path("data/unidades.json")
 RAIZ_PROYECTO = Path(__file__).resolve().parent.parent
+archivo_excel = RAIZ_PROYECTO / "excel/unidades.xlsx"
+salida_json = RAIZ_PROYECTO / "data/unidades.json"
 
 
 def optimizar_geojson_mexico(
@@ -49,6 +49,7 @@ def optimizar_geojson_mexico(
     # LEER GEOJSON
     # -------------------------------------------------
 
+    import geopandas as gpd
     gdf = gpd.read_file(archivo_entrada)
 
     print(f"Entidades encontradas: {len(gdf):,}")
@@ -158,11 +159,16 @@ archivo_geo_original = RAIZ_PROYECTO / "data" / "mexico_estados_original.geojson
 
 archivo_geo_salida = RAIZ_PROYECTO / "data" / "mexico_estados.geojson"
 
-optimizar_geojson_mexico(
-    archivo_entrada=archivo_geo_original,
-    archivo_salida=archivo_geo_salida,
-    tolerancia_metros=500,
-)
+parser = argparse.ArgumentParser()
+parser.add_argument("--cartografia", action="store_true", help="Regenerar GeoJSON desde la fuente local")
+args = parser.parse_args()
+if args.cartografia:
+    optimizar_geojson_mexico(
+        archivo_entrada=archivo_geo_original,
+        archivo_salida=archivo_geo_salida,
+        tolerancia_metros=500,
+    )
+
 
 
 def normalizar_columna(col):

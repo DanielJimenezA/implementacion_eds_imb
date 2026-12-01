@@ -1,4 +1,7 @@
-.xlsx
-.~$xlsx
-.geojsondata/mexico_estados_original.geojson 
-data/mexico_estados_original.geojson 
+.venv/
+__pycache__/
+*.pyc
+~$*
+.DS_Store
+/excel/*.xlsx
+/data/mexico_estados_original.geojson

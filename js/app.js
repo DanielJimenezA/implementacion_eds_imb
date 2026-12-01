@@ -119,7 +119,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 async function cargarDatos() {
   try {
-    const response = await fetch("data/unidades.json");
+    const response = await fetch("data/unidades.json", { cache: "no-cache" });
 
     if (!response.ok) {
       throw new Error("No se pudo cargar data/unidades.json");
@@ -1296,7 +1296,7 @@ function escapeJS(valor) {
 
 async function cargarAcciones() {
   try {
-    const response = await fetch("data/implementacion.json");
+    const response = await fetch("data/implementacion.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     datosAcciones = await response.json();
     pintarAcciones();
@@ -1803,11 +1803,8 @@ function inicializarFiltrosFijos() {
   let preferencia = "ninguno";
   try {
     const guardado = localStorage.getItem(clave);
-    preferencia = modos.includes(guardado)
-      ? guardado
-      : localStorage.getItem("eds-filtros-fijados") === "true"
-      ? "filtros"
-      : "ninguno";
+    preferencia = modos.includes(guardado) ? guardado :
+      localStorage.getItem("eds-filtros-fijados") === "true" ? "filtros" : "ninguno";
   } catch (_) {}
   function actualizar() {
     const altura = Math.ceil(header.getBoundingClientRect().height);
@@ -1817,47 +1814,26 @@ function inicializarFiltrosFijos() {
     const permiteAmbos = window.innerWidth >= 1100 && window.innerHeight >= 650;
     selector.options[1].disabled = !permiteFiltros;
     selector.options[2].disabled = !permiteAmbos;
-    let modo = !permiteFiltros
-      ? "ninguno"
-      : preferencia === "ambos" && !permiteAmbos
-      ? "filtros"
-      : preferencia;
+    let modo = !permiteFiltros ? "ninguno" : preferencia === "ambos" && !permiteAmbos ? "filtros" : preferencia;
     panel.dataset.mode = modo;
-    let extra =
-      modo === "ambos"
-        ? panel.getBoundingClientRect().height
-        : modo === "filtros"
-        ? filtros.getBoundingClientRect().height
-        : 0;
+    let extra = modo === "ambos" ? panel.getBoundingClientRect().height : modo === "filtros" ? filtros.getBoundingClientRect().height : 0;
     // Mantener al menos 200 px de contenido disponible.
     if (modo === "ambos" && altura + extra + 200 > window.innerHeight) {
-      modo = "filtros";
-      panel.dataset.mode = modo;
+      modo = "filtros"; panel.dataset.mode = modo;
       extra = filtros.getBoundingClientRect().height;
       selector.options[2].disabled = true;
     }
     if (modo === "filtros" && altura + extra + 200 > window.innerHeight) {
-      modo = "ninguno";
-      panel.dataset.mode = modo;
-      extra = 0;
-      selector.options[1].disabled = true;
-      selector.options[2].disabled = true;
+      modo = "ninguno"; panel.dataset.mode = modo; extra = 0;
+      selector.options[1].disabled = true; selector.options[2].disabled = true;
     }
     selector.value = modo;
-    selector.title =
-      modo !== preferencia
-        ? "Fijación limitada por el tamaño de pantalla"
-        : "Seleccionar elementos fijos";
-    root.style.setProperty(
-      "--dashboard-scroll-offset",
-      `${Math.ceil(altura + extra + 8)}px`
-    );
+    selector.title = modo !== preferencia ? "Fijación limitada por el tamaño de pantalla" : "Seleccionar elementos fijos";
+    root.style.setProperty("--dashboard-scroll-offset", `${Math.ceil(altura + extra + 8)}px`);
   }
   selector.addEventListener("change", () => {
     preferencia = selector.value;
-    try {
-      localStorage.setItem(clave, preferencia);
-    } catch (_) {}
+    try { localStorage.setItem(clave, preferencia); } catch (_) {}
     actualizar();
   });
   window.addEventListener("resize", actualizar);
