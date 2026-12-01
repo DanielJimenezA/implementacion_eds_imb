@@ -1,0 +1,2731 @@
+{
+  "fuente": "Preparaciones_Implementación_EDS.xlsx",
+  "componentes": [
+    {
+      "id": "computadoras",
+      "nombre": "Computadoras entregadas",
+      "etapa": 1
+    },
+    {
+      "id": "impresoras",
+      "nombre": "Impresoras entregadas",
+      "etapa": 1
+    },
+    {
+      "id": "telecom",
+      "nombre": "Infraestructura de telecomunicaciones (switches y AP’s) entregados",
+      "etapa": 1
+    },
+    {
+      "id": "vpn",
+      "nombre": "Configuración de VPN S25",
+      "etapa": 1
+    },
+    {
+      "id": "colecta",
+      "nombre": "Número de hospitales con colecta de información MoCE y PHEDS",
+      "etapa": 1
+    },
+    {
+      "id": "cargas",
+      "nombre": "Número de hospitales cargados en el sistema",
+      "etapa": 1
+    },
+    {
+      "id": "usuarios",
+      "nombre": "Número de usuarios entregados",
+      "etapa": 2
+    },
+    {
+      "id": "personas",
+      "nombre": "Número de personas capacitadas",
+      "etapa": 2
+    },
+    {
+      "id": "hospitales",
+      "nombre": "Número de hospitales capacitados",
+      "etapa": 2
+    },
+    {
+      "id": "dias",
+      "nombre": "Número de días de capacitación",
+      "etapa": 2
+    }
+  ],
+  "entidades": {
+    "bajacalifornia": {
+      "entidad": "Baja California",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 353,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 2,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 8,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 10,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 10,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 2668,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 890,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 10,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 14,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "bajacaliforniasur": {
+      "entidad": "Baja California Sur",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 9,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 9,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 9,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 2109,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 2,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 1055,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 1054,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 9,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 15,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "campeche": {
+      "entidad": "Campeche",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 2696,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 15,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 968,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 11,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "ciudaddemexico": {
+      "entidad": "CDMX",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 19,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 15,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 27,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 7,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 27,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 7,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 15865,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 4056,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 34,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 212,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        }
+      }
+    },
+    "colima": {
+      "entidad": "Colima",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 6,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 6,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 6,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 1745,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 10,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 475,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 6,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "guanajuato": {
+      "entidad": "Guanajuato",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 1,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 1,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 1,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 1576,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 60,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 1516,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 1,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 5,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "guerrero": {
+      "entidad": "Guerrero",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 58,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 669,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": 334,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": 273,
+            "nota": "47 SW,  226 APs",
+            "switches": 47,
+            "aps": 226
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 1,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 41,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 42,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 42,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": null,
+            "nota": "16.491"
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": null,
+            "nota": "PROGRAMADAS 7-11 DIC"
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": "PROGRAMADAS 7-11 DIC"
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": null,
+            "nota": "PROGRAMADAS 7-11 DIC"
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": "PROGRAMADAS 7-11 DIC"
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": null,
+            "nota": "5 SESIONES PROGRAMADAS 7-11 DIC"
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": "5 SESIONES PROGRAMADAS 7-11 DIC"
+          }
+        }
+      }
+    },
+    "hidalgo": {
+      "entidad": "Hidalgo",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 18,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 18,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 18,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 8645,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 7800,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 18,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 20,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "mexico": {
+      "entidad": "México",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 0,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": 0,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 16,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 44,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 16,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 44,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 4247,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 3450,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 1499,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 15,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 45,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 24,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 19,
+            "nota": null
+          }
+        }
+      }
+    },
+    "michoacan": {
+      "entidad": "Michoacán",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 1,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 24,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 24,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 0,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 2560,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 1738,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 24,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 14,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "morelos": {
+      "entidad": "Morelos",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 175,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": 18,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": 84,
+            "nota": "14 SW, 70 AP's",
+            "switches": 14,
+            "aps": 70
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 12,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 12,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 12,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 3357,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 2400,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 12,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 21,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "nayarit": {
+      "entidad": "Nayarit",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 324,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 17,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 17,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 17,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 17,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 17,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 3275,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 3275,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 17,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 15,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "oaxaca": {
+      "entidad": "Oaxaca",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 0,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 1351,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": 336,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": 222,
+            "nota": "37 SW, 185 AP's",
+            "switches": 37,
+            "aps": 185
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 4,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 35,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 23,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 16,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 22,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 17,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 1756,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 10543,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 1166,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 30,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 9,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 32,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 5,
+            "nota": null
+          }
+        }
+      }
+    },
+    "puebla": {
+      "entidad": "Puebla",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 29,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 25,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 20,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 34,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 20,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 34,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 2503,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": "En espera de los formatos finales para cuantificarlos"
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 1789,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 54,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 71,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "quintanaroo": {
+      "entidad": "Quintana Roo",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 3946,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 2700,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 12,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "sanluispotosi": {
+      "entidad": "San Luis Potosí",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 0,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 742,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": 197,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": 92,
+            "nota": "17 SW, 75 AP's",
+            "switches": 17,
+            "aps": 75
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 15,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 15,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 4173,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 337,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 10,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "sinaloa": {
+      "entidad": "Sinaloa",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 1106,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": 234,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": 178,
+            "nota": "30 SW, 148 AP's",
+            "switches": 30,
+            "aps": 148
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 23,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 22,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 1,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 4552,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 1560,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 23,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 6,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 12,
+            "nota": null
+          }
+        }
+      }
+    },
+    "sonora": {
+      "entidad": "Sonora",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 21,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 21,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 6696,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 790,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 30,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 10,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "tabasco": {
+      "entidad": "Tabasco",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 1,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 22,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 23,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 23,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": null,
+            "nota": "6.522"
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 350,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 23,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 15,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        }
+      }
+    },
+    "tamaulipas": {
+      "entidad": "Tamaulipas",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 0,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 396,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": 248,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": 159,
+            "nota": "27 SW, 132 AP's",
+            "switches": 27,
+            "aps": 132
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 2,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 19,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 20,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 0,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 6852,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 20,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 568,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 21,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 20,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    },
+    "tlaxcala": {
+      "entidad": "Tlaxcala",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 4058,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 1017,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 115,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 13,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 45,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 5,
+            "nota": "5 (reforzamiento, personal becario )"
+          }
+        }
+      }
+    },
+    "veracruz": {
+      "entidad": "Veracruz",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 45,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 14,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 12,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 47,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 0,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 2082,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 716,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 12,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 47,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 10,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 5,
+            "nota": null
+          }
+        }
+      }
+    },
+    "yucatan": {
+      "entidad": "Yucatán",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        }
+      }
+    },
+    "zacatecas": {
+      "entidad": "Zacatecas",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": 18,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": 18,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": 18,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": 7486,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": 5350,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": 18,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": 35,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        }
+      }
+    }
+  },
+  "nacional": {
+    "computadoras": {
+      "numero": {
+        "valor": 2016,
+        "reportadas": 9,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 3158,
+        "reportadas": 6,
+        "total": 24,
+        "nota": null
+      }
+    },
+    "impresoras": {
+      "numero": {
+        "valor": 1367,
+        "reportadas": 7,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 0,
+        "reportadas": 6,
+        "total": 24,
+        "nota": null
+      }
+    },
+    "telecom": {
+      "numero": {
+        "valor": 1008,
+        "reportadas": 6,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 0,
+        "reportadas": 6,
+        "total": 24,
+        "nota": null
+      }
+    },
+    "vpn": {
+      "numero": {
+        "valor": 166,
+        "reportadas": 17,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 165,
+        "reportadas": 16,
+        "total": 24,
+        "nota": null
+      }
+    },
+    "colecta": {
+      "numero": {
+        "valor": 429,
+        "reportadas": 23,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 132,
+        "reportadas": 22,
+        "total": 24,
+        "nota": null
+      }
+    },
+    "cargas": {
+      "numero": {
+        "valor": 374,
+        "reportadas": 23,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 167,
+        "reportadas": 22,
+        "total": 24,
+        "nota": null
+      }
+    },
+    "usuarios": {
+      "numero": {
+        "valor": 88205,
+        "reportadas": 21,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 15232,
+        "reportadas": 20,
+        "total": 24,
+        "nota": null
+      }
+    },
+    "personas": {
+      "numero": {
+        "valor": 42510,
+        "reportadas": 22,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 4184,
+        "reportadas": 18,
+        "total": 24,
+        "nota": null
+      }
+    },
+    "hospitales": {
+      "numero": {
+        "valor": 409,
+        "reportadas": 22,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 101,
+        "reportadas": 20,
+        "total": 24,
+        "nota": null
+      }
+    },
+    "dias": {
+      "numero": {
+        "valor": 630,
+        "reportadas": 22,
+        "total": 24,
+        "nota": null
+      },
+      "pendiente": {
+        "valor": 46,
+        "reportadas": 20,
+        "total": 24,
+        "nota": null
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@ let mapa;
 let markers = [];
 let datosGlobales = [];
 let tipoChart = null;
-let datosEquipamiento = [];
+let datosAcciones = null;
 
 const mexicoBounds = [
   [14.0, -118.5],
@@ -114,7 +114,7 @@ const etapaColores = {
 
 document.addEventListener("DOMContentLoaded", () => {
   cargarDatos();
-  cargarEquipamiento();
+  cargarAcciones();
 });
 
 async function cargarDatos() {
@@ -528,6 +528,7 @@ function aplicarFiltros() {
   filtrado = filtrado.filter((d) => d.avance >= avanceMinimo);
 
   actualizarDashboard(filtrado);
+  pintarAcciones();
 }
 
 function actualizarDashboard(data) {
@@ -1293,195 +1294,83 @@ function escapeJS(valor) {
   return String(valor).replace(/'/g, "\\'");
 }
 
-async function cargarEquipamiento() {
+async function cargarAcciones() {
   try {
-    const response = await fetch("data/equipamiento.json");
-
-    if (!response.ok) {
-      throw new Error("No se pudo cargar data/equipamiento.json");
-    }
-
-    const data = await response.json();
-
-    datosEquipamiento = data.map((item) => ({
-      ...item,
-      entidad: texto(item.entidad ?? item.ENTIDAD ?? item.Entidad),
-
-      pc_requerimiento: numero(item.pc_requerimiento),
-      pc_entregado: numero(item.pc_entregado),
-
-      aps_requerimiento: numero(item.aps_requerimiento),
-      aps_entregado: numero(item.aps_entregado),
-
-      impresoras_requerimiento: numero(item.impresoras_requerimiento),
-      impresoras_entregado: numero(item.impresoras_entregado),
-    }));
-
-    cargarMatrizEquipamiento(datosEquipamiento);
-    cargarKpiEquipamiento(datosEquipamiento);
-    cargarMatrizEquipamiento(datosEquipamiento);
+    const response = await fetch("data/implementacion.json");
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    datosAcciones = await response.json();
+    pintarAcciones();
   } catch (error) {
-    console.warn("Equipamiento no disponible:", error);
+    document.getElementById("acciones-matriz").textContent =
+      "Información de acciones no disponible.";
+    console.error(error);
   }
 }
 
-function calcularPorcentajeEquipamiento(entregado, requerido) {
-  if (!requerido || requerido <= 0) return 0;
-  return (entregado / requerido) * 100;
+function claveAcciones(valor) {
+  return String(valor || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
 }
 
-function crearCeldaEquipamiento(entidad, tipo, entregado, requerido) {
-  const porcentaje = calcularPorcentajeEquipamiento(entregado, requerido);
-  const faltante = Math.max(requerido - entregado, 0);
-
-  let clase = "equipment-danger";
-
-  if (porcentaje >= 75) {
-    clase = "equipment-success-strong";
-  } else if (porcentaje >= 50) {
-    clase = "equipment-success";
-  } else if (porcentaje >= 25) {
-    clase = "equipment-warning";
+function pintarAcciones() {
+  if (!datosAcciones) return;
+  const entidad = document.getElementById("f-entidad").value;
+  const contenedor = document.getElementById("acciones-matriz");
+  document.getElementById("acciones-entidad").textContent =
+    entidad || "NACIONAL";
+  const filas = entidad
+    ? datosAcciones.entidades[claveAcciones(entidad)]?.componentes
+    : datosAcciones.nacional;
+  contenedor.replaceChildren();
+  if (!filas) {
+    contenedor.textContent = "Sin hoja de información para esta entidad.";
+    return;
   }
-
-  return `
-    <div
-      class="equipment-cell equipment-value ${clase}"
-      title="Entregado: ${entregado.toLocaleString(
-        "es-MX"
-      )} de ${requerido.toLocaleString(
-    "es-MX"
-  )}&#10;Faltante: ${faltante.toLocaleString("es-MX")}"
-      onclick="filtrarEquipamientoEntidad('${escapeJS(entidad)}', '${tipo}')"
-    >
-      ${porcentaje.toFixed(1)}%
-    </div>
-  `;
-}
-
-function cargarMatrizEquipamiento(data) {
-  const contenedor = document.getElementById("equipment-matrix");
-
-  if (!contenedor) return;
-
-  const entidades = [
-    ...new Set(data.map((d) => d.entidad).filter(Boolean)),
-  ].sort();
-
-  contenedor.innerHTML = `
-    <div class="equipment-matrix">
-      <div class="equipment-cell equipment-header">Entidad</div>
-      <div class="equipment-cell equipment-header">PC</div>
-      <div class="equipment-cell equipment-header">AP'S</div>
-      <div class="equipment-cell equipment-header">Impresoras</div>
-
-      ${entidades
-        .map((entidad) => {
-          const filas = data.filter((d) => d.entidad === entidad);
-
-          const pcReq = sumarCampo(filas, "pc_requerimiento");
-          const pcEnt = sumarCampo(filas, "pc_entregado");
-
-          const apsReq = sumarCampo(filas, "aps_requerimiento");
-          const apsEnt = sumarCampo(filas, "aps_entregado");
-
-          const impReq = sumarCampo(filas, "impresoras_requerimiento");
-          const impEnt = sumarCampo(filas, "impresoras_entregado");
-
-          return `
-            <div class="equipment-cell equipment-entity">${entidad}</div>
-            ${crearCeldaEquipamiento(entidad, "PC", pcEnt, pcReq)}
-            ${crearCeldaEquipamiento(entidad, "AP'S", apsEnt, apsReq)}
-            ${crearCeldaEquipamiento(entidad, "Impresoras", impEnt, impReq)}
-          `;
-        })
-        .join("")}
-    </div>
-  `;
-}
-
-function filtrarEquipamientoEntidad(entidad, tipo) {
-  const unidades = datosGlobales.filter(
-    (d) => texto(d.entidad) === texto(entidad)
-  );
-
-  cargarTabla(unidades);
-  cargarMapa(unidades);
-  cargarIndicadores(unidades);
-  cargarDistribucionEtapas(unidades);
-  cargarGraficaTipologia(unidades);
-  cargarEntidades(unidades);
-  cargarMatrizAvance(unidades);
-
-  document.getElementById(
-    "results-count"
-  ).innerText = `${unidades.length} unidades`;
-
-  document.getElementById(
-    "map-count"
-  ).innerText = `${unidades.length} unidades`;
-
-  document.getElementById(
-    "table-count"
-  ).innerText = `${unidades.length} resultados · Equipamiento ${tipo} · ${entidad}`;
-
-  const detalle = document.getElementById("detalle-unidad");
-
-  if (detalle) {
-    detalle.innerHTML = `
-      <div class="no-data">
-        Mostrando ${unidades.length} unidades para:<br>
-        <strong>${entidad}</strong><br>
-        Equipamiento: <strong>${tipo}</strong>
-      </div>
-    `;
+  const tabla = document.createElement("table");
+  tabla.className = "acciones-tabla";
+  const encabezado = tabla.createTHead().insertRow();
+  for (const nombre of ["Componente", "Realizado/Entregado", "Pendiente"]) {
+    const th = document.createElement("th");
+    th.textContent = nombre;
+    encabezado.append(th);
   }
-
-  const tabla = document.querySelector(".bottom-grid");
-
-  if (tabla) {
-    tabla.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    });
+  const cuerpo = tabla.createTBody();
+  for (const componente of datosAcciones.componentes) {
+    if (["computadoras", "usuarios"].includes(componente.id)) {
+      const grupo = cuerpo.insertRow();
+      grupo.className = "acciones-grupo";
+      const celda = grupo.insertCell();
+      celda.colSpan = 3;
+      celda.textContent =
+        componente.etapa === 1 ? "1. PREPARACIONES" : "2. IMPLEMENTACIÓN";
+    }
+    const fila = cuerpo.insertRow();
+    fila.insertCell().textContent = componente.nombre;
+    for (const campo of ["numero", "pendiente"]) {
+      const dato = filas[componente.id][campo];
+      const celda = fila.insertCell();
+      celda.textContent =
+        dato.valor == null ? "—" : dato.valor.toLocaleString("es-MX");
+      if (campo === "pendiente" && dato.valor > 0)
+        celda.classList.add("acciones-pendiente");
+      if (dato.nota || (!entidad && dato.reportadas < dato.total)) {
+        const nota = document.createElement("small");
+        nota.textContent = entidad
+          ? dato.nota
+          : `${dato.reportadas}/${dato.total} entidades con cifra`;
+        celda.append(nota);
+      }
+    }
   }
-}
-
-function sumarCampo(data, campo) {
-  return data.reduce((acc, item) => {
-    const valor = Number(item[campo]);
-    return acc + (Number.isFinite(valor) ? valor : 0);
-  }, 0);
-}
-
-function pintarKpiEquipamiento(prefix, requerido, entregado) {
-  const porcentaje = calcularPorcentajeEquipamiento(entregado, requerido);
-
-  const porcentajeEl = document.getElementById(`eq-kpi-${prefix}`);
-  const detalleEl = document.getElementById(`eq-kpi-${prefix}-detalle`);
-
-  if (!porcentajeEl || !detalleEl) return;
-
-  porcentajeEl.innerText = porcentaje.toFixed(1);
-
-  detalleEl.innerText = `${entregado.toLocaleString(
-    "es-MX"
-  )} / ${requerido.toLocaleString("es-MX")} entregadas`;
-}
-
-function cargarKpiEquipamiento(data) {
-  const pcReq = sumarCampo(data, "pc_requerimiento");
-  const pcEnt = sumarCampo(data, "pc_entregado");
-
-  const apsReq = sumarCampo(data, "aps_requerimiento");
-  const apsEnt = sumarCampo(data, "aps_entregado");
-
-  const impReq = sumarCampo(data, "impresoras_requerimiento");
-  const impEnt = sumarCampo(data, "impresoras_entregado");
-
-  pintarKpiEquipamiento("pc", pcReq, pcEnt);
-  pintarKpiEquipamiento("aps", apsReq, apsEnt);
-  pintarKpiEquipamiento("impresoras", impReq, impEnt);
+  contenedor.append(tabla);
+  const nota = document.createElement("p");
+  nota.className = "acciones-nota";
+  nota.textContent =
+    "— Sin cifra cuantificable. Nacional: suma de cifras disponibles; los días son acumulados por entidad. Telecomunicaciones: suma de switches y AP cuando se desglosan.";
+  contenedor.append(nota);
 }
 
 async function copiarMatrizSVG() {
@@ -1901,4 +1790,86 @@ function esFormatoCubierto(valor) {
   const v = valorUpper(valor);
 
   return v === "CONCLUIDO" || v === "NO APLICA";
+}
+// Fijación de filtros y KPIs, independiente de los datos.
+function inicializarFiltrosFijos() {
+  const header = document.querySelector("header");
+  const panel = document.getElementById("dashboard-pin");
+  const filtros = document.getElementById("filters-sticky");
+  const selector = document.getElementById("pin-mode");
+  if (!header || !panel || !filtros || !selector) return;
+  const clave = "eds-modo-fijacion";
+  const modos = ["ninguno", "filtros", "ambos"];
+  let preferencia = "ninguno";
+  try {
+    const guardado = localStorage.getItem(clave);
+    preferencia = modos.includes(guardado)
+      ? guardado
+      : localStorage.getItem("eds-filtros-fijados") === "true"
+      ? "filtros"
+      : "ninguno";
+  } catch (_) {}
+  function actualizar() {
+    const altura = Math.ceil(header.getBoundingClientRect().height);
+    const root = document.documentElement;
+    root.style.setProperty("--header-height", `${altura}px`);
+    const permiteFiltros = window.innerWidth > 900 && window.innerHeight > 450;
+    const permiteAmbos = window.innerWidth >= 1100 && window.innerHeight >= 650;
+    selector.options[1].disabled = !permiteFiltros;
+    selector.options[2].disabled = !permiteAmbos;
+    let modo = !permiteFiltros
+      ? "ninguno"
+      : preferencia === "ambos" && !permiteAmbos
+      ? "filtros"
+      : preferencia;
+    panel.dataset.mode = modo;
+    let extra =
+      modo === "ambos"
+        ? panel.getBoundingClientRect().height
+        : modo === "filtros"
+        ? filtros.getBoundingClientRect().height
+        : 0;
+    // Mantener al menos 200 px de contenido disponible.
+    if (modo === "ambos" && altura + extra + 200 > window.innerHeight) {
+      modo = "filtros";
+      panel.dataset.mode = modo;
+      extra = filtros.getBoundingClientRect().height;
+      selector.options[2].disabled = true;
+    }
+    if (modo === "filtros" && altura + extra + 200 > window.innerHeight) {
+      modo = "ninguno";
+      panel.dataset.mode = modo;
+      extra = 0;
+      selector.options[1].disabled = true;
+      selector.options[2].disabled = true;
+    }
+    selector.value = modo;
+    selector.title =
+      modo !== preferencia
+        ? "Fijación limitada por el tamaño de pantalla"
+        : "Seleccionar elementos fijos";
+    root.style.setProperty(
+      "--dashboard-scroll-offset",
+      `${Math.ceil(altura + extra + 8)}px`
+    );
+  }
+  selector.addEventListener("change", () => {
+    preferencia = selector.value;
+    try {
+      localStorage.setItem(clave, preferencia);
+    } catch (_) {}
+    actualizar();
+  });
+  window.addEventListener("resize", actualizar);
+  if (typeof ResizeObserver !== "undefined") {
+    const observador = new ResizeObserver(actualizar);
+    observador.observe(header);
+    observador.observe(filtros);
+  }
+  actualizar();
+}
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", inicializarFiltrosFijos);
+} else {
+  inicializarFiltrosFijos();
 }
