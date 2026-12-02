@@ -58,31 +58,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": 353,
+            "valor": 510,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 150,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 98,
+            "nota": "16 SW, 82 AP's",
+            "switches": 16,
+            "aps": 82
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -163,31 +165,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 347,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 70,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 59,
+            "nota": "9 SW, 50 AP's",
+            "switches": 9,
+            "aps": 50
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -268,31 +272,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 138,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 114,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 36,
+            "nota": "6 SW, 30 AP's",
+            "switches": 6,
+            "aps": 30
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -368,36 +374,143 @@
         }
       }
     },
-    "ciudaddemexico": {
-      "entidad": "CDMX",
+    "chiapas": {
+      "entidad": "Chiapas",
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 1000,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 506,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
             "valor": null,
+            "nota": "-"
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": "-"
+          }
+        },
+        "vpn": {
+          "numero": {
+            "valor": null,
             "nota": null
           },
           "pendiente": {
             "valor": null,
+            "nota": null
+          }
+        },
+        "colecta": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "cargas": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "usuarios": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "personas": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "hospitales": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        },
+        "dias": {
+          "numero": {
+            "valor": null,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": null,
+            "nota": null
+          }
+        }
+      }
+    },
+    "ciudaddemexico": {
+      "entidad": "CDMX",
+      "componentes": {
+        "computadoras": {
+          "numero": {
+            "valor": 500,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 1423,
+            "nota": null
+          }
+        },
+        "impresoras": {
+          "numero": {
+            "valor": 510,
+            "nota": null
+          },
+          "pendiente": {
+            "valor": 0,
+            "nota": null
+          }
+        },
+        "telecom": {
+          "numero": {
+            "valor": 331,
+            "nota": "51 SW, 280 AP's",
+            "switches": 51,
+            "aps": 280
+          },
+          "pendiente": {
+            "valor": 0,
             "nota": null
           }
         },
@@ -478,31 +591,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 60,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 42,
+            "nota": "6 SW, 36 AP's",
+            "switches": 6,
+            "aps": 36
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -584,31 +699,31 @@
         "computadoras": {
           "numero": {
             "valor": null,
-            "nota": null
+            "nota": "-"
           },
           "pendiente": {
             "valor": null,
-            "nota": null
+            "nota": "-"
           }
         },
         "impresoras": {
           "numero": {
             "valor": null,
-            "nota": null
+            "nota": "-"
           },
           "pendiente": {
             "valor": null,
-            "nota": null
+            "nota": "-"
           }
         },
         "telecom": {
           "numero": {
             "valor": null,
-            "nota": null
+            "nota": "-"
           },
           "pendiente": {
             "valor": null,
-            "nota": null
+            "nota": "-"
           }
         },
         "vpn": {
@@ -724,13 +839,13 @@
             "nota": null
           },
           "pendiente": {
-            "valor": 41,
+            "valor": 40,
             "nota": null
           }
         },
         "colecta": {
           "numero": {
-            "valor": 42,
+            "valor": 41,
             "nota": null
           },
           "pendiente": {
@@ -740,7 +855,7 @@
         },
         "cargas": {
           "numero": {
-            "valor": 42,
+            "valor": 41,
             "nota": null
           },
           "pendiente": {
@@ -795,31 +910,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 114,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 158,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 103,
+            "nota": "14 SW, 89 AP's",
+            "switches": 14,
+            "aps": 89
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -900,41 +1017,43 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": 0,
+            "valor": 757,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 2554,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": 0,
+            "valor": 662,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 588,
+            "nota": "93 SW, 495 AP's",
+            "switches": 93,
+            "aps": 495
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "vpn": {
           "numero": {
-            "valor": null,
+            "valor": 8,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 20,
             "nota": null
           }
         },
@@ -1005,31 +1124,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 1165,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 285,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 197,
+            "nota": "26 SW, 171 AP's",
+            "switches": 26,
+            "aps": 171
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -1217,31 +1338,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": 324,
+            "valor": 507,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 108,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 89,
+            "nota": "16 SW, 73 AP's",
+            "switches": 16,
+            "aps": 73
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -1429,31 +1552,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 593,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 1853,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 521,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 406,
+            "nota": "70 SW, 336 AP's",
+            "switches": 70,
+            "aps": 336
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -1534,31 +1659,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 468,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 113,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 99,
+            "nota": "17 SW, 82 AP's",
+            "switches": 17,
+            "aps": 82
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -1853,31 +1980,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 722,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 245,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 156,
+            "nota": "21 SW, 135 AP's",
+            "switches": 21,
+            "aps": 135
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -1958,31 +2087,31 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 185,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
             "valor": null,
-            "nota": null
+            "nota": "15 SW, 118 AP's"
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
+            "valor": 244,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -2002,7 +2131,7 @@
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -2012,7 +2141,7 @@
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -2022,17 +2151,17 @@
             "nota": "6.522"
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "personas": {
           "numero": {
-            "valor": 350,
+            "valor": 491,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -2042,7 +2171,7 @@
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -2052,7 +2181,7 @@
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         }
@@ -2170,31 +2299,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 332,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 20,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 42,
+            "nota": "1 SW, 41 AP's",
+            "switches": 1,
+            "aps": 41
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -2275,41 +2406,43 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 2583,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 624,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 410,
+            "nota": "70 SW, 340 AP's",
+            "switches": 70,
+            "aps": 340
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "vpn": {
           "numero": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -2380,32 +2513,32 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 395,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 50,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
             "valor": null,
-            "nota": null
+            "nota": "-"
           },
           "pendiente": {
             "valor": null,
-            "nota": null
+            "nota": "-"
           }
         },
         "vpn": {
@@ -2485,31 +2618,33 @@
       "componentes": {
         "computadoras": {
           "numero": {
-            "valor": null,
+            "valor": 486,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "impresoras": {
           "numero": {
-            "valor": null,
+            "valor": 131,
             "nota": null
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
         "telecom": {
           "numero": {
-            "valor": null,
-            "nota": null
+            "valor": 98,
+            "nota": "9 SW, 89 AP's",
+            "switches": 9,
+            "aps": 89
           },
           "pendiente": {
-            "valor": null,
+            "valor": 0,
             "nota": null
           }
         },
@@ -2589,85 +2724,85 @@
   "nacional": {
     "computadoras": {
       "numero": {
-        "valor": 2016,
-        "reportadas": 9,
-        "total": 24,
+        "valor": 7530,
+        "reportadas": 24,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
-        "valor": 3158,
-        "reportadas": 6,
-        "total": 24,
+        "valor": 13599,
+        "reportadas": 24,
+        "total": 25,
         "nota": null
       }
     },
     "impresoras": {
       "numero": {
-        "valor": 1367,
-        "reportadas": 7,
-        "total": 24,
+        "valor": 5694,
+        "reportadas": 23,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
         "valor": 0,
-        "reportadas": 6,
-        "total": 24,
+        "reportadas": 24,
+        "total": 25,
         "nota": null
       }
     },
     "telecom": {
       "numero": {
-        "valor": 1008,
-        "reportadas": 6,
-        "total": 24,
+        "valor": 4006,
+        "reportadas": 22,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
         "valor": 0,
-        "reportadas": 6,
-        "total": 24,
+        "reportadas": 22,
+        "total": 25,
         "nota": null
       }
     },
     "vpn": {
       "numero": {
-        "valor": 166,
-        "reportadas": 17,
-        "total": 24,
+        "valor": 174,
+        "reportadas": 19,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
-        "valor": 165,
-        "reportadas": 16,
-        "total": 24,
+        "valor": 184,
+        "reportadas": 18,
+        "total": 25,
         "nota": null
       }
     },
     "colecta": {
       "numero": {
-        "valor": 429,
+        "valor": 428,
         "reportadas": 23,
-        "total": 24,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
         "valor": 132,
-        "reportadas": 22,
-        "total": 24,
+        "reportadas": 23,
+        "total": 25,
         "nota": null
       }
     },
     "cargas": {
       "numero": {
-        "valor": 374,
+        "valor": 373,
         "reportadas": 23,
-        "total": 24,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
         "valor": 167,
-        "reportadas": 22,
-        "total": 24,
+        "reportadas": 23,
+        "total": 25,
         "nota": null
       }
     },
@@ -2675,27 +2810,27 @@
       "numero": {
         "valor": 88205,
         "reportadas": 21,
-        "total": 24,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
         "valor": 15232,
-        "reportadas": 20,
-        "total": 24,
+        "reportadas": 21,
+        "total": 25,
         "nota": null
       }
     },
     "personas": {
       "numero": {
-        "valor": 42510,
+        "valor": 42651,
         "reportadas": 22,
-        "total": 24,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
         "valor": 4184,
-        "reportadas": 18,
-        "total": 24,
+        "reportadas": 19,
+        "total": 25,
         "nota": null
       }
     },
@@ -2703,13 +2838,13 @@
       "numero": {
         "valor": 409,
         "reportadas": 22,
-        "total": 24,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
         "valor": 101,
-        "reportadas": 20,
-        "total": 24,
+        "reportadas": 21,
+        "total": 25,
         "nota": null
       }
     },
@@ -2717,13 +2852,13 @@
       "numero": {
         "valor": 630,
         "reportadas": 22,
-        "total": 24,
+        "total": 25,
         "nota": null
       },
       "pendiente": {
         "valor": 46,
-        "reportadas": 20,
-        "total": 24,
+        "reportadas": 21,
+        "total": 25,
         "nota": null
       }
     }
